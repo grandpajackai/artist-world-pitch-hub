@@ -1,6 +1,6 @@
 /* ==========================================================================
    GIL VENTURES · EXECUTIVE ARTIST-MANAGEMENT PITCH DECK
-   11-Slide Luxury Editorial Presentation — Desktop 16:9 & Mobile Fluid
+   12-Slide Luxury Editorial Presentation — Desktop 16:9 & Mobile Fluid
    ========================================================================== */
 
 :root {
@@ -435,7 +435,7 @@ button {
 /* Closing slide */
 .close-links {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px 28px;
   margin-top: 28px;
   padding-top: 22px;
